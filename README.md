@@ -65,9 +65,11 @@ The app reads from a single JSON source and renders UI based on available data. 
 
 ## ⚙️ Tech Stack
 
-* Next.js (App Router)
+* Next.js 14 (App Router)
 * TypeScript
 * Tailwind CSS
+* Framer Motion (for modal animations & micro-interactions)
+* Lucide React (for crisp consistent iconography)
 
 ---
 
@@ -78,13 +80,15 @@ npm install
 npm run dev
 ```
 
+Open `http://localhost:3000` to preview the catalog.
+
 ---
 
-## ✨ Additional Improvements
+## ✨ Additional Features & Premium UX
 
-* Loading states for better UX
-* Error handling (item not found, empty data)
-* Clean and accessible UI
-* SEO-friendly metadata
-
-
+* **Global Command Menu (`Cmd+K`)**: A custom-built, fully accessible search modal powered by Framer Motion. Press `Cmd+K` (or `Ctrl+K`) anywhere in the app to instantly search the entire JSON catalog and directly navigate to item details via arrow keys or enter.
+* **Glassmorphism & Micro-Interactions**: The detail page hero images (`ItemHero`) feature a dynamic, mouse-tracking radial gradient overlay that simulates studio glass-glare, providing an incredibly premium, Apple-like feel.
+* **Snappy, Robust Card Navigation**: Item cards feature an absolute pseudo-link layer overlay, completely eliminating hit-area bugs and providing buttery-smooth hover elevations.
+* **Loading and Empty States**: Elegant skeleton loaders and a custom `404 Not Found` page using responsive layouts.
+* **SEO-friendly metadata**: Built-in dynamic OpenGraph tags generated across all pages.
+* **Dark Mode**: Integrated dark/light mode seamless toggle functionality.

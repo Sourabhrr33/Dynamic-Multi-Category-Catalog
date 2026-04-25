@@ -12,8 +12,17 @@ export function CommandMenu() {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isMac, setIsMac] = useState(true);
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
+
+  // Detect OS for shortcut key display
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const platform = window.navigator?.platform || window.navigator?.userAgent || "";
+      setIsMac(platform.toUpperCase().indexOf("MAC") >= 0);
+    }
+  }, []);
 
   const catalog = getCatalog();
 
@@ -102,7 +111,7 @@ export function CommandMenu() {
           <span className="hidden sm:inline">Search catalog...</span>
         </span>
         <kbd className="hidden sm:inline-flex h-5 items-center gap-1 rounded bg-bg px-1.5 font-sans text-[10px] font-medium text-muted/80 opacity-100 group-hover:text-ink">
-          <Command className="h-3 w-3" />
+          {isMac ? <Command className="h-3 w-3" /> : <span className="text-[11px] leading-none uppercase tracking-wider">Ctrl</span>}
           <span>K</span>
         </kbd>
       </button>
@@ -151,7 +160,7 @@ export function CommandMenu() {
 
               {query && results.length === 0 && (
                 <div className="p-6 text-center text-[15px] text-muted">
-                  No results found for "{query}".
+                  No results found for &quot;{query}&quot;.
                 </div>
               )}
 
