@@ -1,0 +1,340 @@
+[
+  {
+    "itemname": "Kia Sonet",
+    "category": "Cars",
+    "tagline": "A compact SUV with a surprising amount of attitude.",
+    "image": "https://stimg.cardekho.com/images/car-images/930x620/Kia/Sonet/9783/1705386619542/222_Pewter-Olive_33382d.jpg",
+    "itemprops": [
+      { "label": "Color", "value": "Pewter Olive" },
+      { "label": "Engine", "value": "1.2L Kappa" },
+      { "label": "RPM", "value": "6000" },
+      { "label": "Capacity", "value": "5 Seater" }
+    ]
+  },
+  {
+    "itemname": "iPhone 16 Pro",
+    "category": "Phones",
+    "tagline": "Titanium, a tetraprism telephoto, and a screen built for sunlight.",
+    "image": "https://images.unsplash.com/photo-1726732970014-f2df88c87dd3?q=80&w=1032&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Lens Type", "value": "Tetraprism Telephoto" },
+      { "label": "Screen Size", "value": "6.3-inch" },
+      { "label": "Battery", "value": "3577 mAh" }
+    ]
+  },
+  {
+    "itemname": "Tesla Model 3",
+    "category": "Cars",
+    "tagline": "The electric sedan that made range anxiety feel outdated.",
+    "image": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-3-Main-Hero-Desktop-LHD.jpg",
+    "itemprops": [
+      { "label": "Range", "value": "341 miles" },
+      { "label": "0-60 mph", "value": "5.8s" },
+      { "label": "Top Speed", "value": "125 mph" }
+    ]
+  },
+  {
+    "itemname": "MacBook Pro M3",
+    "category": "Computers",
+    "tagline": "Silicon designed for photographers, filmmakers, and everyone in between.",
+    "image": "https://images.unsplash.com/photo-1724859234679-964acf07b126?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Processor", "value": "Apple M3 Max" },
+      { "label": "RAM", "value": "36GB" },
+      { "label": "Display", "value": "Liquid Retina XDR" }
+    ]
+  },
+  {
+    "itemname": "Ducati Panigale V4",
+    "category": "Bikes",
+    "tagline": "Borgo Panigale's love letter to the front straight.",
+    "image": "https://images.ctfassets.net/x7j9qwvpvr5s/43adRuY33iuCayAyMy3wTw/5545b174f876fc95ffcfff3d643c4d23/Ducati-MY25-Panigale-V4-overview-carousel-hero-link-1600x650-01.jpg",
+    "itemprops": [
+      { "label": "Type", "value": "Superbike" },
+      { "label": "Displacement", "value": "1,103 cc" },
+      { "label": "Max Power", "value": "214 hp" }
+    ]
+  },
+  {
+    "itemname": "Samsung S24 Ultra",
+    "category": "Phones",
+    "tagline": "A 100× zoom, a stylus, and a titanium frame to hold it all.",
+    "image": "https://images.samsung.com/in/smartphones/galaxy-s24-ultra/images/galaxy-s24-ultra-highlights-color-carousel-exclusive.jpg",
+    "itemprops": [
+      { "label": "Zoom", "value": "100x Space Zoom" },
+      { "label": "Stylus", "value": "S-Pen Included" }
+    ]
+  },
+  {
+    "itemname": "Royal Enfield Himalayan",
+    "category": "Bikes",
+    "tagline": "The adventurer's bike, built for the road less paved.",
+    "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/gma/gma-himalayan.webp",
+    "itemprops": [
+      { "label": "Engine", "value": "Sherpa 450" },
+      { "label": "Weight", "value": "196 kg" }
+    ]
+  },
+  {
+    "itemname": "Dell XPS 15",
+    "category": "Computers",
+    "tagline": "A CNC-milled chassis wrapped around serious creator hardware.",
+    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-15-9530/media-gallery/touch-black/notebook-xps-15-9530-t-black-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=677&qlt=100,1&resMode=sharp2&size=677,402&chrss=full",
+    "itemprops": [
+      { "label": "GPU", "value": "RTX 4050" },
+      { "label": "Chassis", "value": "CNC Aluminum" }
+    ]
+  },
+  {
+    "itemname": "Hyundai Tucson",
+    "category": "Cars",
+    "tagline": "A crossover with sharper creases than its segment dares.",
+    "image": "https://stimg.cardekho.com/images/carexteriorimages/630x420/Hyundai/Tucson/10133/1762431617294/front-left-side-47.jpg",
+    "itemprops": [
+      { "label": "AWD", "value": "Yes" }
+    ]
+  },
+  {
+    "itemname": "Google Pixel 9",
+    "category": "Phones",
+    "tagline": "Google's camera stack paired with a chip built for it.",
+    "image": "https://images.unsplash.com/photo-1727132528094-117c9dceb047?q=80&w=1031&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Chip", "value": "Tensor G4" }
+    ]
+  },
+  {
+    "itemname": "Kawasaki Ninja H2",
+    "category": "Bikes",
+    "tagline": "Supercharged theatre — there is nothing quite like the whine.",
+    "image": "https://cdn.bikedekho.com/processedimages/kawasaki/kawasaki-ninja-h2/source/kawasaki-ninja-h261a5ba444bbd9.jpg",
+    "itemprops": [
+      { "label": "Supercharged", "value": "Yes" }
+    ]
+  },
+  {
+    "itemname": "ASUS ROG Zephyrus",
+    "category": "Computers",
+    "tagline": "A gaming laptop that refuses to look like one.",
+    "image": "https://www.amd.com/content/dam/amd/en/images/products/laptops/2201103-amd-advantage-laptop-rog-zephyrus-g14-video-thumbnail.png",
+    "itemprops": [
+      { "label": "Screen", "value": "OLED" }
+    ]
+  },
+  {
+    "itemname": "Honda Civic",
+    "category": "Cars",
+    "tagline": "The sedan that raised a generation of drivers.",
+    "image": "https://images10.gaadi.com/usedcar_image/5247609/original/processed_50a4a83c-3124-4bde-982c-ab0888306cfb.jpg?imwidth=930",
+    "itemprops": [
+      { "label": "Hybrid", "value": "Available" }
+    ]
+  },
+  {
+    "itemname": "OnePlus 12",
+    "category": "Phones",
+    "tagline": "Fast charging, fast screen, fast everything.",
+    "image": "https://imgs.search.brave.com/J2oKrlKjJ-nIFwv-DvHWsskgA1vun-Qe21pKTBrUYcg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y25ldC5jb20vYS9p/bWcvcmVzaXplL2Nm/ZGY2N2FiOTQyMWM3/ZjdmYjc5ZDQwMDBj/MzhjZGRjMjdkYjNm/OWUvaHViLzIwMjQv/MDEvMjIvYTc2ZmUy/OGEtNjgyNC00MzI5/LTg3NjUtNjYyMDVm/YmJjNTIyL29uZXBs/dXMtMTItMTJyLWNu/ZXQtbGFueG9uLXJl/dmlldy0xMS5qcGc_/YXV0bz13ZWJwJmZp/dD1jcm9wJmhlaWdo/dD0zNjImd2lkdGg9/NjQ0",
+    "itemprops": [
+      { "label": "Charge", "value": "100W" }
+    ]
+  },
+  {
+    "itemname": "BMW S1000RR",
+    "category": "Bikes",
+    "tagline": "The sportbike every track-day regular knows on sight.",
+    "image": "https://imgs.search.brave.com/MLnRAqJ4g5uJP1oieyiD9Nu6z06sKCBnl25db6XnvJc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdk/LmFlcGxjZG4uY29t/LzY0MngzNjEvbi9j/dy9lYy8xOTE0MDUv/Ym13LXMxMDAwcnIt/cmlnaHQtc2lkZS12/aWV3Ny5qcGVnP2lz/aWc9MCZxPTc1",
+    "itemprops": [
+      { "label": "HP", "value": "205" }
+    ]
+  },
+  {
+    "itemname": "Toyota Fortuner",
+    "category": "Cars",
+    "tagline": "Body-on-frame, diesel-fed, and built for any road you can name.",
+    "image": "https://static3.toyotabharat.com/images/showroom/fortuner/fortuner-mmc/new-fortuner.webp",
+    "itemprops": [
+      { "label": "Engine", "value": "2.8L Diesel" }
+    ]
+  },
+  {
+    "itemname": "Nothing Phone 2",
+    "category": "Phones",
+    "tagline": "A phone that turned light into a language.",
+    "image": "https://imgs.search.brave.com/_8xKzsucYHNzZXVnfxBpTD0IGRrKeCgQ9dJ0t4c4IXA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mZG4u/Z3NtYXJlbmEuY29t/L2ltZ3Jvb3QvcmV2/aWV3cy8yMi9ub3Ro/aW5nLXBob25lLTEv/bGlmZXN0eWxlLy0x/MDI0dzIvZ3NtYXJl/bmFfMDExLmpwZw",
+    "itemprops": [
+      { "label": "Glyph", "value": "Version 2.0" }
+    ]
+  },
+  {
+    "itemname": "Harley Fat Boy",
+    "category": "Bikes",
+    "tagline": "Milwaukee-built, unapologetically heavy, and unmistakable.",
+    "image": "https://images.unsplash.com/photo-1646904473811-a6a4b3a0a508?q=80&w=774&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Engine", "value": "Milwaukee-Eight 114" }
+    ]
+  },
+  {
+    "itemname": "Lenovo Legion 5",
+    "category": "Computers",
+    "tagline": "A gaming rig that stays calm under pressure — and under load.",
+    "image": "https://cdn.mos.cms.futurecdn.net/iATyhDP3bd5cX9Jn5TsTiM-1920-80.jpg.webp",
+    "itemprops": [
+      { "label": "GPU", "value": "RTX 4060" }
+    ]
+  },
+  {
+    "itemname": "Volkswagen Virtus",
+    "category": "Cars",
+    "tagline": "German proportions for an everyday sedan.",
+    "image": "https://cdn-s3.autocarindia.com/volkswagen/Virtus/500_8133.jpg?w=640&q=75",
+    "itemprops": [
+      { "label": "TSI", "value": "1.5L" }
+    ]
+  },
+  {
+    "itemname": "Triumph Rocket 3",
+    "category": "Bikes",
+    "tagline": "The biggest production motorcycle engine, delivered as a cruiser.",
+    "image": "https://images.unsplash.com/photo-1740750047356-47f64339d196?q=80&w=387&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "CC", "value": "2458cc" }
+    ]
+  },
+  {
+    "itemname": "Surface Pro 9",
+    "category": "Computers",
+    "tagline": "The tablet that keeps trying to be your laptop — and mostly wins.",
+    "image": "https://images.unsplash.com/photo-1682939634606-363829072b91?q=80&w=464&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "CPU", "value": "Intel i7" }
+    ]
+  },
+  {
+    "itemname": "Ford Mustang",
+    "category": "Cars",
+    "tagline": "Pony-car heritage with a Coyote V8 still doing the talking.",
+    "image": "https://images.unsplash.com/photo-1591293836027-e05b48473b67?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Engine", "value": "5.0L Coyote V8" }
+    ]
+  },
+  {
+    "itemname": "Yamaha R1",
+    "category": "Bikes",
+    "tagline": "The crossplane crankshaft and an exhaust note you remember.",
+    "image": "https://images.unsplash.com/photo-1626840362735-afb64615318d?q=80&w=387&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Tech", "value": "Crossplane" }
+    ]
+  },
+  {
+    "itemname": "HP Spectre x360",
+    "category": "Computers",
+    "tagline": "A convertible that finally feels worth its hinge.",
+    "image": "https://images.unsplash.com/photo-1599299009482-3b5326fc52e4?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Nits", "value": "400" }
+    ]
+  },
+  {
+    "itemname": "Audi e-tron GT",
+    "category": "Cars",
+    "tagline": "Ingolstadt's electric grand tourer, quiet where it counts.",
+    "image": "https://images.unsplash.com/photo-1615222874898-37089fcf47ee?q=80&w=465&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "0-100", "value": "3.3s" }
+    ]
+  },
+  {
+    "itemname": "Suzuki Hayabusa",
+    "category": "Bikes",
+    "tagline": "The original hyperbike — aerodynamics first, everything else second.",
+    "image": "https://images.unsplash.com/photo-1719161107534-6dc58147c3a4?q=80&w=774&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Top Speed", "value": "299 km/h" }
+    ]
+  },
+  {
+    "itemname": "Porsche 911 GT3",
+    "category": "Cars",
+    "tagline": "Naturally aspirated, manual-optional, and still the benchmark.",
+    "image": "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Weight", "value": "1435 kg" }
+    ]
+  },
+  {
+    "itemname": "Alienware m18",
+    "category": "Computers",
+    "tagline": "A desktop replacement that isn't shy about being one.",
+    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/alienware-notebooks/alienware-m18-mlk/media-gallery/hd/laptop-alienware-m18-r2-hd-perkey-intel-bk-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=522&qlt=100,1&resMode=sharp2&size=522,402&chrss=full",
+    "itemprops": [
+      { "label": "Display", "value": "18-inch QHD+" }
+    ]
+  },
+  {
+    "itemname": "Jeep Wrangler",
+    "category": "Cars",
+    "tagline": "Doors-off, top-down, and happiest off the tarmac.",
+    "image": "https://images.unsplash.com/photo-1640021042546-2a1b900f324b?q=80&w=464&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Offroad", "value": "Rock-Trac 4WD" }
+    ]
+  },
+  {
+    "itemname": "KTM Duke 390",
+    "category": "Bikes",
+    "tagline": "Austrian-engineered, single-cylinder, and mischievous by design.",
+    "image": "https://images.unsplash.com/photo-1591378603223-e15b45a81640?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Weight", "value": "165kg" }
+    ]
+  },
+  {
+    "itemname": "Motorola Edge 50 Pro",
+    "category": "Phones",
+    "tagline": "A 144Hz pOLED panel in a curved, vegan-leather back.",
+    "image": "https://amateurphotographer.com/wp-content/uploads/sites/7/2024/05/Motorola-Edge-50-Pro-closeup-of-cameras-e1741256801259.jpg?w=900",
+    "itemprops": [
+      { "label": "Display", "value": "144Hz pOLED" }
+    ]
+  },
+  {
+    "itemname": "ASUS ROG Phone 8",
+    "category": "Phones",
+    "tagline": "A gaming phone that finally remembered to bring the 3.5mm jack.",
+    "image": "https://www.cnet.com/a/img/resize/d3abe24000cb0a0039f997b46ab22e3945781eed/hub/2024/01/14/c12c1958-45aa-40ea-9bbb-8ed19f4fa6fe/p1000268.jpg?auto=webp&width=1200",
+    "itemprops": [
+      { "label": "Audio", "value": "3.5mm Jack Included" }
+    ]
+  },
+  {
+    "itemname": "HP Omen 16",
+    "category": "Computers",
+    "tagline": "Aggressive thermals, quieter exterior — a gaming laptop grown up.",
+    "image": "https://images.unsplash.com/photo-1613750147830-c770850838b0?q=80&w=435&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Cooling", "value": "Tempest Cooling" }
+    ]
+  },
+  {
+    "itemname": "Land Rover Defender",
+    "category": "Cars",
+    "tagline": "A rugged icon, reimagined with more composure and a taller sill.",
+    "image": "https://images.unsplash.com/photo-1722786102904-c6bf6bec8fc3?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Ground Clearance", "value": "291mm" }
+    ]
+  },
+  {
+    "itemname": "Lamborghini Revuelto",
+    "category": "Cars",
+    "tagline": "A hybridized V12 flagship — electrified, never muted.",
+    "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=870&auto=format&fit=crop",
+    "itemprops": [
+      { "label": "Hybrid", "value": "V12 PHEV" }
+    ]
+  }
+]
