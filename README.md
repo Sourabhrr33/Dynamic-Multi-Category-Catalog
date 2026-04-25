@@ -4,7 +4,7 @@ A responsive web application that dynamically renders a multi-category product c
 
 ## 🚀 Live Demo
 
-[Add your Vercel link here]
+https://dynamic-multi-category-catalog.vercel.app/
 
 ---
 
